@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "entrou": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "function": "megalo:inicio/entrar"
+  }
+}

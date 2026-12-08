@@ -1,0 +1,264 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "lado": "megalo:block/maquina_lado",
+    "topo": "megalo:block/maquina_topo",
+    "base": "megalo:block/maquina_base",
+    "grelha": "megalo:block/maquina_grelha",
+    "ecra": "megalo:block/maquina_ecra_on",
+    "luz": "megalo:block/maquina_luz_on",
+    "ambar": "megalo:block/maquina_ambar_on",
+    "particle": "megalo:block/maquina_lado"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        2,
+        1
+      ],
+      "to": [
+        15,
+        11,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lado"
+        },
+        "south": {
+          "texture": "#lado"
+        },
+        "east": {
+          "texture": "#lado"
+        },
+        "west": {
+          "texture": "#lado"
+        },
+        "up": {
+          "texture": "#lado"
+        },
+        "down": {
+          "texture": "#lado"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        11,
+        0
+      ],
+      "to": [
+        16,
+        13,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#topo"
+        },
+        "south": {
+          "texture": "#topo"
+        },
+        "east": {
+          "texture": "#topo"
+        },
+        "west": {
+          "texture": "#topo"
+        },
+        "up": {
+          "texture": "#topo"
+        },
+        "down": {
+          "texture": "#topo"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        13,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#grelha"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5,
+        0.5
+      ],
+      "to": [
+        15,
+        9,
+        1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#luz"
+        }
+      },
+      "light_emission": 12
+    },
+    {
+      "from": [
+        3,
+        13,
+        11
+      ],
+      "to": [
+        13,
+        26,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lado"
+        },
+        "south": {
+          "texture": "#lado"
+        },
+        "east": {
+          "texture": "#lado"
+        },
+        "west": {
+          "texture": "#lado"
+        },
+        "up": {
+          "texture": "#lado"
+        },
+        "down": {
+          "texture": "#lado"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        17,
+        10.5
+      ],
+      "to": [
+        15,
+        27,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ecra"
+        }
+      },
+      "light_emission": 12
+    },
+    {
+      "from": [
+        5,
+        13,
+        3
+      ],
+      "to": [
+        11,
+        14,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#ambar"
+        }
+      },
+      "light_emission": 12
+    },
+    {
+      "from": [
+        7,
+        14,
+        5
+      ],
+      "to": [
+        9,
+        20,
+        7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lado"
+        },
+        "south": {
+          "texture": "#lado"
+        },
+        "east": {
+          "texture": "#lado"
+        },
+        "west": {
+          "texture": "#lado"
+        },
+        "up": {
+          "texture": "#lado"
+        },
+        "down": {
+          "texture": "#lado"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        19,
+        4
+      ],
+      "to": [
+        11,
+        20,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#luz"
+        }
+      },
+      "light_emission": 12
+    }
+  ]
+}

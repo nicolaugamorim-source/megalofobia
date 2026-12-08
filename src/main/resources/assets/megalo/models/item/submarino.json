@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "megalo:item/submarino_cor",
+    "layer1": "megalo:item/submarino"
+  }
+}

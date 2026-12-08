@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "megalo:block/lula_manto",
+    "up": "megalo:block/lula_manto",
+    "down": "megalo:block/lula_barriga",
+    "north": "megalo:block/lula_manto",
+    "south": "megalo:block/lula_manto",
+    "east": "megalo:block/lula_manto",
+    "west": "megalo:block/lula_manto"
+  }
+}

@@ -1,0 +1,847 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "biomes": [
+            {
+              "biome": "megalo:mar_glacial",
+              "parameters": {
+                "continentalness": [
+                  -2.0,
+                  -0.19
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  -0.35
+                ],
+                "weirdness": [
+                  -2.0,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:fossa_abissal",
+              "parameters": {
+                "continentalness": [
+                  -2.0,
+                  -0.5
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:oceano_antigo",
+              "parameters": {
+                "continentalness": [
+                  -0.5,
+                  -0.19
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:rio_largo",
+              "parameters": {
+                "continentalness": [
+                  -0.19,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.2,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  2.0
+                ],
+                "weirdness": [
+                  -0.06,
+                  0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:rio_largo",
+              "parameters": {
+                "continentalness": [
+                  -0.19,
+                  -0.11
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.2,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:montanhas_geladas",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.45
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  -0.35
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:canions",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.1
+                ],
+                "humidity": [
+                  -2.0,
+                  -0.1
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:picos_rochosos",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.45
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:picos_rochosos",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.45
+                ],
+                "humidity": [
+                  -0.1,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:tundra_gelada",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  0.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  -0.35
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:vale_nebuloso",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  0.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  -0.35
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:planalto_mistico",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  -0.1
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:vale_nebuloso",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -0.1,
+                  0.25
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:floresta_jurassica",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  0.25,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:deserto_colossal",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.1,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  -0.1
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:savana_ancestral",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -0.1,
+                  0.25
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:floresta_jurassica",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  0.25,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  -2.0,
+                  -0.06
+                ]
+              }
+            },
+            {
+              "biome": "megalo:rio_largo",
+              "parameters": {
+                "continentalness": [
+                  -0.19,
+                  -0.11
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.2,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  2.0
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:montanhas_geladas",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.45
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  -0.35
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:canions",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.1
+                ],
+                "humidity": [
+                  -2.0,
+                  -0.1
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:picos_rochosos",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.45
+                ],
+                "humidity": [
+                  -2.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:picos_rochosos",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -2.0,
+                  -0.45
+                ],
+                "humidity": [
+                  -0.1,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:tundra_gelada",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  0.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  -0.35
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:vale_nebuloso",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  0.0,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -2.0,
+                  -0.35
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:planalto_mistico",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  -0.1
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:vale_nebuloso",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -0.1,
+                  0.25
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:floresta_jurassica",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  0.25,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  -0.35,
+                  0.3
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:deserto_colossal",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.1,
+                  2.0
+                ],
+                "humidity": [
+                  -2.0,
+                  -0.1
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:savana_ancestral",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  -0.1,
+                  0.25
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            },
+            {
+              "biome": "megalo:floresta_jurassica",
+              "parameters": {
+                "continentalness": [
+                  -0.11,
+                  2.0
+                ],
+                "depth": 0.0,
+                "erosion": [
+                  -0.45,
+                  2.0
+                ],
+                "humidity": [
+                  0.25,
+                  2.0
+                ],
+                "offset": 0.0,
+                "temperature": [
+                  0.3,
+                  2.0
+                ],
+                "weirdness": [
+                  0.06,
+                  2.0
+                ]
+              }
+            }
+          ]
+        },
+        "settings": "megalo:ymir"
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    }
+  }
+}

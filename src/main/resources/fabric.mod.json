@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "megalofobia",
+  "version": "${version}",
+  "name": "Megalofobia: Planeta Ymir",
+  "description": "Acordas no planeta Ymir: um mundo colossal, sem mobs vanilla, com uma estação de pesquisa protegida e uma Lula Colossal de 100 blocos nas fossas oceânicas.",
+  "authors": [
+    "Nicolau"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/megalofobia/icon.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~26.2",
+    "fabric-api": "*",
+    "fabric-creative-tab-api-v1": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "pt.nicolau.megalofobia.Megalofobia"
+    ],
+    "client": [
+      "pt.nicolau.megalofobia.cliente.MegalofobiaCliente"
+    ]
+  }
+}

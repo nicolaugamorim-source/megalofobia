@@ -1,0 +1,1 @@
+$execute rotated $(yaw) 0 positioned ^ ^ ^$(d) positioned ~ 20 ~ if biome ~ ~ ~ #megalo:lula if block ~ ~5 ~ #megalo:agua if block ~ ~16 ~ #megalo:agua if block ~ ~27 ~ #megalo:agua rotated ~ 0 run function megalo:lula/invocar

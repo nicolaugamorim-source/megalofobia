@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "megalo:item/carro_cor",
+    "layer1": "megalo:item/carro"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "megalo:block/lula_cabeca",
+    "up": "megalo:block/lula_cabeca",
+    "down": "megalo:block/lula_barriga",
+    "north": "megalo:block/lula_cabeca",
+    "south": "megalo:block/lula_cabeca",
+    "east": "megalo:block/lula_cabeca",
+    "west": "megalo:block/lula_cabeca"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "ativo=false,facing=north": {
+      "model": "megalo:block/mesa_veiculos"
+    },
+    "ativo=true,facing=north": {
+      "model": "megalo:block/mesa_veiculos_on"
+    },
+    "ativo=false,facing=east": {
+      "model": "megalo:block/mesa_veiculos",
+      "y": 90
+    },
+    "ativo=true,facing=east": {
+      "model": "megalo:block/mesa_veiculos_on",
+      "y": 90
+    },
+    "ativo=false,facing=south": {
+      "model": "megalo:block/mesa_veiculos",
+      "y": 180
+    },
+    "ativo=true,facing=south": {
+      "model": "megalo:block/mesa_veiculos_on",
+      "y": 180
+    },
+    "ativo=false,facing=west": {
+      "model": "megalo:block/mesa_veiculos",
+      "y": 270
+    },
+    "ativo=true,facing=west": {
+      "model": "megalo:block/mesa_veiculos_on",
+      "y": 270
+    }
+  }
+}
