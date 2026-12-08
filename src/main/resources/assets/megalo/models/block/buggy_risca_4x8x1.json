@@ -1,0 +1,82 @@
+{
+ "textures": {
+  "t": "megalo:block/buggy_risca_4x8x1",
+  "particle": "megalo:block/buggy_risca_4x8x1"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.0,
+      0.0,
+      5.0,
+      1.0
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      5.0,
+      0.0,
+      9.0,
+      1.0
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "east": {
+     "uv": [
+      0.0,
+      1.0,
+      1.0,
+      9.0
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "north": {
+     "uv": [
+      1.0,
+      1.0,
+      5.0,
+      9.0
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      5.0,
+      1.0,
+      6.0,
+      9.0
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      6.0,
+      1.0,
+      10.0,
+      9.0
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}

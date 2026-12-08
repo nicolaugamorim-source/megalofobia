@@ -1,0 +1,76 @@
+{
+ "textures": {
+  "t": "megalo:block/buggy_metal_21x3x2",
+  "particle": "megalo:block/buggy_metal_21x3x2"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.5,
+      0.0,
+      5.75,
+      0.5
+     ],
+     "texture": "#t"
+    },
+    "down": {
+     "uv": [
+      5.75,
+      0.0,
+      11.0,
+      0.5
+     ],
+     "texture": "#t"
+    },
+    "east": {
+     "uv": [
+      0.0,
+      0.5,
+      0.5,
+      1.25
+     ],
+     "texture": "#t"
+    },
+    "north": {
+     "uv": [
+      0.5,
+      0.5,
+      5.75,
+      1.25
+     ],
+     "texture": "#t"
+    },
+    "west": {
+     "uv": [
+      5.75,
+      0.5,
+      6.25,
+      1.25
+     ],
+     "texture": "#t"
+    },
+    "south": {
+     "uv": [
+      6.25,
+      0.5,
+      11.5,
+      1.25
+     ],
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}
