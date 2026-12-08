@@ -49,6 +49,6 @@ public class FabricadorMenu extends MenuBase {
 
 	@Override
 	public boolean stillValid(Player player) {
-		return be == null || player.distanceToSqr(be.getBlockPos().getCenter()) < 64;
+		return be == null || player.distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(be.getBlockPos())) < 64;
 	}
 }

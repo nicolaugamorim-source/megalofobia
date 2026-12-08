@@ -29,7 +29,7 @@ public final class Protecao {
 			int dx = pos.getX() - b.getX(), dy = pos.getY() - b.getY(), dz = pos.getZ() - b.getZ();
 			boolean dentro = dx >= -9 && dx <= 15 && dz >= -9 && dz <= 11 && dy >= -12 && dy <= 21;
 			if (dentro) {
-				player.displayClientMessage(Component.translatable("msg.megalo.base_protegida"), true);
+				if (player instanceof net.minecraft.server.level.ServerPlayer sp) sp.sendSystemMessage(Component.translatable("msg.megalo.base_protegida"), true);
 				return false;
 			}
 			return true;

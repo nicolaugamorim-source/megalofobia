@@ -101,8 +101,8 @@ public class VeiculoEntidade extends Entity {
 		return Vec3.ZERO;
 	}
 
-	@Override
-	public InteractionResult interact(Player player, InteractionHand hand) {
+	/** Chamado pelo UseEntityCallback (Megalofobia.init). */
+	public InteractionResult aoInteragir(Player player, InteractionHand hand) {
 		if (player.isSecondaryUseActive()) {
 			return InteractionResult.PASS;
 		}

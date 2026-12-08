@@ -109,6 +109,8 @@ public class Megalofobia implements ModInitializer {
 	public void onInitialize() {
 		Pesquisas.init();
 		Protecao.init();
+		net.fabricmc.fabric.api.event.player.UseEntityCallback.EVENT.register((player, level, hand, entity, hit) ->
+				entity instanceof pt.nicolau.megalofobia.entidade.VeiculoEntidade v ? v.aoInteragir(player, hand) : net.minecraft.world.InteractionResult.PASS);
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id("ymir"),
 				FabricCreativeModeTab.builder()
 						.title(Component.translatable("itemGroup.megalo.ymir"))

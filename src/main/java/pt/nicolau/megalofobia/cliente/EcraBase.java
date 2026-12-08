@@ -26,10 +26,8 @@ public abstract class EcraBase<M extends AbstractContainerMenu> extends Abstract
 	private final Identifier fundo;
 
 	protected EcraBase(M menu, Inventory inv, Component title, String textura, int w, int h) {
-		super(menu, inv, title);
+		super(menu, inv, title, w, h);
 		this.fundo = Megalofobia.id("textures/gui/" + textura + ".png");
-		this.imageWidth = w;
-		this.imageHeight = h;
 		this.inventoryLabelY = h - 94;
 	}
 
@@ -56,7 +54,7 @@ public abstract class EcraBase<M extends AbstractContainerMenu> extends Abstract
 	}
 
 	protected static Component nome(String itemId) {
-		return Inventarios.item(itemId).getName();
+		return new net.minecraft.world.item.ItemStack(Inventarios.item(itemId)).getHoverName();
 	}
 
 	protected void extras(GuiGraphicsExtractor g, int mouseX, int mouseY) {
